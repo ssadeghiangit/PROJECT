@@ -802,6 +802,7 @@ padding: 60px 0;
     padding-right: 210px;
     padding-top: 75px;
     position: relative;
+     box-sizing: border-box;
 
 }
 .camping-content {
@@ -917,7 +918,7 @@ padding: 60px 0;
 
 .footer-grid {
     display: grid;
-    /* ستون آخر (خبرنامه) را کمی عریض‌تر کردیم */
+    /* ستون آخر (خبرنامه)  کمی عریض‌تر  */
     grid-template-columns: repeat(4, 1fr) 1.5fr; 
     gap: 30px;
     padding-bottom: 30px;
@@ -946,16 +947,15 @@ padding: 60px 0;
 }
 
 .footer-col ul li a:hover {
-    color: #f97316; /* تغییر رنگ به نارنجی در هاور */
+    color: #f97316;
+     /* تغییر رنگ به نارنجی در هاور */
 }
 
-/* رنگ نارنجی برای شماره تماس و ایمیل */
 .contact-info a {
     color: #f97316 !important;
     font-weight: bold;
 }
 
-/* --- بخش خبرنامه و شبکه‌های اجتماعی --- */
 .socials {
     display: flex;
     gap: 15px;
@@ -1003,14 +1003,12 @@ padding: 60px 0;
     font-weight: bold;
 }
 
-/* --- خط جداکننده --- */
 .footer-divider {
     border: 0;
     border-top: 1px solid #1e293b;
     margin: 20px 0 40px 0;
 }
 
-/* --- بخش درباره ما و نمادها --- */
 .footer-middle {
     display: flex;
     justify-content: space-between;
@@ -1068,7 +1066,6 @@ padding: 60px 0;
     font-size: 14px;
 }
 
-/* --- نوار کپی‌رایت نهایی --- */
 .copyright-bar {
     background-color: #020617; /* تیره‌تر از بدنه فوتر */
     padding: 15px 0;
@@ -1092,27 +1089,6 @@ padding: 60px 0;
 .copyright-bar img {
     width: 18px;
 }
-
-/* --- واکنش‌گرایی برای موبایل --- */
-/* @media (max-width: 992px) {
-    .footer-grid {
-        grid-template-columns: repeat(2, 1fr);
-    }
-} */
-/* 
-@media (max-width: 600px) {
-    .footer-grid {
-        grid-template-columns: 1fr;
-    }
-    .footer-middle {
-        flex-direction: column-reverse;
-        text-align: center;
-    }
-    .flex-between {
-        flex-direction: column;
-        gap: 10px;
-    }
-} */
 
 
 
@@ -1220,7 +1196,7 @@ padding: 60px 0;
       display: grid;
       grid-template-columns: 1fr 1fr; 
       gap: 16px;
-      /* align-items: stretch; */
+     
       
     }
   
@@ -1233,7 +1209,7 @@ padding: 60px 0;
     }
     .card-overlay{
         font-size: 10px;
-        /* height: 60px; */
+        
         align-items: flex-end;
         position: relative;
 
@@ -1516,9 +1492,7 @@ padding: 60px 0;
     .camping-card {
          height: 175px;
         width: 100%;
-        
         padding: 65px 35px;
-       
         margin: 10px 0;
     }
     
@@ -1587,7 +1561,6 @@ padding: 60px 0;
       
         padding: 20px;
         border-radius: 12px;
-        /* box-shadow: 0 4px 12px rgba(0,0,0,0.08); */
         margin-bottom: 20px;
     }
     
@@ -1789,9 +1762,6 @@ padding: 60px 0;
     .footer-divider {
         display: none;
     }
-
-
-    
 
 }
 
